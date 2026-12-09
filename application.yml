@@ -2,4 +2,4 @@ company:
   name: ECommerce Platform
 
 app:
-  message: Configuration loaded from Config Server updated!
+  message: Configuration loaded from Config Server updated with bus refresh.
